@@ -16,7 +16,7 @@
 
 > **状态：** 已用 `terraform validate` 针对 `digitalocean/digitalocean` 2.x 校验通过，但还没有在真实账户上 apply 过。
 
-姊妹仓库：[terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) · [aws-eks-terraform](https://github.com/lai3d/aws-eks-terraform) · [alicloud-ack-terraform](https://github.com/lai3d/alicloud-ack-terraform) · [tencentcloud-tke-terraform](https://github.com/lai3d/tencentcloud-tke-terraform) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws)。
+姊妹仓库：[terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) (AKS) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) (GKE) · [aws-eks-terraform](https://github.com/lai3d/aws-eks-terraform) (EKS) · [alicloud-ack-terraform](https://github.com/lai3d/alicloud-ack-terraform) (ACK) · [tencentcloud-tke-terraform](https://github.com/lai3d/tencentcloud-tke-terraform) (TKE) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws) （自建，不用 EKS）。
 
 ## 目录结构
 
