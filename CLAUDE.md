@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Two Terraform root modules for a managed DOKS (DigitalOcean Kubernetes) cluster, mirroring the sibling repos (`terraform-azure-aks`, `gcp-gke-terraform`, `aws-eks-terraform`, `alicloud-ack-terraform`, `tencentcloud-tke-terraform`). Provider `digitalocean/digitalocean ~> 2.0`. **Not yet applied to a live account.**
+Two Terraform root modules for a managed DOKS (DigitalOcean Kubernetes) cluster, mirroring the sibling repos (`azure-aks-terraform`, `gcp-gke-terraform`, `aws-eks-terraform`, `alicloud-ack-terraform`, `tencentcloud-tke-terraform`). Provider `digitalocean/digitalocean ~> 2.0`. **Not yet applied to a live account.**
 
 - `bootstrap/` — Spaces state bucket (`prevent_destroy`). Needs `DIGITALOCEAN_TOKEN` plus `SPACES_ACCESS_KEY_ID`/`SPACES_SECRET_ACCESS_KEY`. Local state.
 - `terraform/` — VPC + `digitalocean_kubernetes_cluster` (node pool inline). `s3` backend pointed at Spaces: static settings (`skip_*`, dummy `region`, `use_lockfile`) in `versions.tf`; `bucket`/`endpoints` in gitignored `terraform/backend.hcl`; auth via `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY` set to the Spaces key.
